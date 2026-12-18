@@ -250,7 +250,7 @@ for (group_name in names(gene_groups)) {
              cluster_rows = FALSE, cluster_cols = FALSE, 
              fontsize_number = 10, 
              cellwidth = 80,  
-             fontface = 'bold',
+            #  fontface = 'bold',
              number_color = 'black',
              main = paste0("Heatmap Correlazione (p.adj < ", p_threshold, " in ", group_name, ")"),
              breaks = seq(-1, 1, length.out = 51)) 
@@ -317,7 +317,7 @@ for (group_name in names(gene_groups)) {
             border_color = NA, 
             fontsize = 10, 
             scale = "row", 
-            fontsize_row = 8, 
+            # fontsize_row = 8, 
             cellwidth = 20,
             main = paste0("Heatmap Norm Counts - ", group_name))
       dev.off()

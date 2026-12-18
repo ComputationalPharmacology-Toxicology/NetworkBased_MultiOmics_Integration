@@ -6,6 +6,8 @@ network_plot
 output
 plot
 
+# script
+5_DEresults_central_nodes.ipynb
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

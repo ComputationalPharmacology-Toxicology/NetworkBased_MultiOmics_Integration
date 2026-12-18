@@ -284,7 +284,7 @@ for (group_name in names(gene_groups_comb_names)) {
              cluster_rows = FALSE, cluster_cols = FALSE, 
              fontsize_number = 10,  
              cellwidth = 80,  
-             fontface = 'bold',
+            #  fontface = 'bold',
              number_color = 'black',
              main = paste0("Heatmap Correlazione (p.adj < ", p_threshold, " in ", group_name, ")"),
              breaks = seq(-1, 1, length.out = 51))  

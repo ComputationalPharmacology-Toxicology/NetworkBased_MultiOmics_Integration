@@ -5,15 +5,18 @@
 #!       "1_create_object_script.sh" on work nodes                                              
 #---
 
-# # install libraries
+# install libraries
+# install.packages("BiocManager", repos="https://cloud.r-project.org")
 # BiocManager::install("impute") # in order to install WGCNA
 # BiocManager::install("WGCNA") # in order to install WGCNA
 # install.packages('flashClust')
+# install.packages('tidyverse')
+# BiocManager::install("DESeq2")
 # BiocManager::install("rversions") # in order to install devtools
 # install.packages("xml2") # in order to install devtools
-# install.packages("devtools")
-# BiocManager::install('devtools')
+# install.packages("devtools", repos = "https://cloud.r-project.org")
 # devtools::install_github("kevinblighe/CorLevelPlot")
+# install.packages("pheatmap")
 
 # load libraries
 library(devtools)
